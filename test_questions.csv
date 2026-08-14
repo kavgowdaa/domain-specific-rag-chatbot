@@ -1,0 +1,9 @@
+#	Question	Expected Answer	Result
+1	What is the candidate's name?	Kavya	✅
+2	What programming languages does the candidate know?	Python, Kotlin, SQL, Java, C	✅
+3	What is the candidate's CGPA?	8.04	✅
+4	Where did the candidate complete CSE?	Srinivas Institute of Technology	✅
+5	What projects has the candidate worked on?	3 projects	✅
+...	...	...	...
+14	What is the candidate's favorite food?	Not available	✅
+15	What is the candidate's salary?	Not available	✅
